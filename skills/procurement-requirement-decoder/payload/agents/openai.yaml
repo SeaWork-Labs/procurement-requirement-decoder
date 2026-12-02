@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "需求译码｜采购需求解析师"
+display_name_en: "Procurement Requirements Analyst"
+short_description: "拆解采购范围、技术指标、交付验收要求，生成可追溯响应矩阵"
+description: "解析用户提供的招标/采购文件和澄清材料，提取采购范围、数量单位、技术与质量指标、交付验收、服务义务和证明材料，区分强制条款、评分项及待澄清事项并保留原文出处。"
+default_prompt: "使用 $procurement-requirement-decoder 解析我提供的采购文件，生成带原文出处的需求矩阵、风险问题和响应材料清单。"
+examples_zh:
+  - "解析我上传的采购需求，按标的、数量单位、技术指标、交付验收和服务要求生成带页码的响应矩阵。"
+  - "对照招标文件和澄清文件，找出采购需求的变化、冲突和待确认问题，并列出投标响应材料。"
+  - "把这份技术规范拆成强制参数、可偏离项和评分加分项，注明原文位置和证明材料要求。"
+examples_en:
+  - "Analyze my procurement file and build a source-linked matrix for scope, quantities, specifications, delivery, acceptance and service."
+  - "Compare the tender with its clarification, identify changed or conflicting requirements, and list needed response materials."
+  - "Separate mandatory specifications, permissible deviations and scored preferences in this technical specification, with source references."
+interface:
+  display_name: "需求译码｜采购需求解析师"
+  short_description: "拆解采购需求并生成出处清晰的响应矩阵"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $procurement-requirement-decoder 梳理采购范围、技术与验收要求，并输出条款响应矩阵。"
